@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>First task</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f2f2f2;
+        margin: 0;
+        text-align: center;
+    }
+
+    .page {
+        width: 800px;
+        max-width: 90%;
+        margin: 20px auto;
+        background: white;
+        border: 1px solid #ccc;
+    }
+
+    .header {
+        background: linear-gradient(90deg, #ff5f6d, #ffc371);
+        color: rgb(0, 0, 0);
+        padding: 20px;
+        font-size: 50px;
+        font-weight: bold;
+    }
+
+    .content {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .content label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+    }
+
+    .content input {
+        margin-top: 5px;
+        padding: 5px;
+        width: 60%;
+        max-width: 400px;
+    }
+
+    .plan-box {
+        width: 300px;
+        background: #e6e6e6;
+        border: 1px solid #ccc;
+        padding: 10px;
+        display: inline-block;
+        vertical-align: top;
+        margin: 10px;
+        text-align: left;
+    }
+
+    .footer {
+        background: #e0e0e0;
+        padding: 15px;
+        text-align: center;
+        font-size: 13px;
+    }
+
+    .signature-box {
+        border: 1px solid #ccc;
+        height: 30px;
+        width: 200px;
+        background: white;
+        margin: 5px auto;
+    }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+    <div class="header">Application Form</div>
+
+    <div class="content">
+       
+        <h3>General Questions</h3>
+        <label>Proposed Insured's Name:</label>
+        <input type="text" name="insured_name">
+
+        <label>Date of Birth:</label>
+        <input type="text" name="dob" placeholder="DD / MM / YYYY">
+
+        <label>Gender:</label>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+
+        <label>Passport No:</label>
+        <input type="text" name="passport">
+
+        <label>Address:</label>
+        <input type="text" name="address">
+
+        <label>Phone:</label>
+        <input type="text" name="phone">
+
+        <label>Email:</label>
+        <input type="text" name="email">
+
+        <label>ID Number:</label>
+        <input type="text" name="id_number">
+
+        <label>Social Security Number:</label>
+        <input type="text" name="ssn">
+
+        <label>Status:</label>
+        <input type="radio" name="status"> Single
+        <input type="radio" name="status"> Married
+        <input type="radio" name="status"> Divorced
+
+        <label>Occupation:</label>
+        <input type="text" name="occupation">
+
+        <label>Are you a retiree?</label>
+        <input type="radio" name="retiree"> Yes
+        <input type="radio" name="retiree"> No
+
+        
+        <h3>Personal Details</h3>
+        <label>Name of Beneficiary:</label>
+        <input type="text" name="beneficiary">
+
+        <label>Bank Account:</label>
+        <input type="text" name="bank_account">
+
+        <label>Address of Bank:</label>
+        <input type="text" name="bank_address">
+
+        <label>Relation:</label>
+        <input type="radio" name="relation"> Employee
+        <input type="radio" name="relation"> Spouse
+        <input type="radio" name="relation"> Children
+
+
+        <h3>Plans</h3>
+        <div class="plan-box">
+            <p><b>PLAN A</b></p>
+            <p>Starting from $25 per week (excl. VAT)</p>
+            <p><small>See more details on page 17</small></p>
+        </div>
+
+        <div class="plan-box">
+            <p><b>PLAN B — JOIN NOW!</b></p>
+            <p>Starting from $21 per week (excl. VAT)</p>
+            <p><small>See more details on page 17</small></p>
+        </div>
+
+       
+        <h3>The Policy</h3>
+        <label>Units:</label>
+        <input type="text" name="units">
+
+        <label>Annual Premium:</label>
+        <input type="text" name="premium">
+
+        <label>Payment Mode:</label>
+        <input type="radio" name="payment"> Annual
+        <input type="radio" name="payment"> Semi-Annual
+        <input type="radio" name="payment"> Monthly
+
+        <label>Cash with Application:</label>
+        <input type="text" name="cash">
+
+        <label>Planned modal premium:</label>
+        <input type="text" name="planned_premium">
+
+      
+        <h3>Signature</h3>
+        <label>Signature:</label>
+        <div class="signature-box"></div>
+
+        <label>Date:</label>
+        <input type="text" name="signature_date" placeholder="DD / MM / YYYY">
+
+    </div>
+
+    <div class="footer">
+        <b>Terms & Conditions</b><br>
+        Improvement should be measured regularly and assessed in order
+        for you to know what's beneficial and what is not.
+        <br><br>
+        <b>Signature:</b>
+        <div class="signature-box"></div>
+        <br>
+        <b>Date:</b> __________________
+    </div>
+
+</div>
+
+</body>
+</html>
